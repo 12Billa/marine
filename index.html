@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marine Construction</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    html, body { margin: 0; }
+
+    body {
+      font-family: "Overpass", Arial, sans-serif;
+      background: #000;
+    }
+
+    .hero {
+      position: relative;
+      width: 100%;
+      max-width: 1920px;
+      min-width: 1200px;
+      height: 850px;
+      margin: 0 auto;
+      overflow: hidden;
+      color: #fff;
+      background: #26352e url("images/Layer 1.png") center top / 1920px 850px no-repeat;
+    }
+
+    .hero::before {
+      position: absolute;
+      inset: 0;
+      content: "";
+      background: rgba(0, 0, 0, 0.6);
+    }
+
+    .brand {
+      position: absolute;
+      z-index: 1;
+      top: 59px;
+      left: 150px;
+      width: 150px;
+      height: 50px;
+    }
+
+    .brand img {
+      display: block;
+      width: 150px;
+      height: 50px;
+      object-fit: contain;
+      filter: brightness(0) invert(1);
+    }
+
+    .main-nav {
+      position: absolute;
+      z-index: 2;
+      top: 72px;
+      left: 576px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 768px;
+      height: 20px;
+      white-space: nowrap;
+    }
+
+    .main-nav a {
+      color: #fff;
+      font-family: "Overpass", Arial, sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.2;
+      text-decoration: none;
+      text-transform: uppercase;
+      white-space: pre;
+      text-rendering: geometricPrecision;
+    }
+
+    .header-phone {
+      position: absolute;
+      z-index: 2;
+      top: 16px;
+      left: 1615px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      height: 20px;
+      color: #fff;
+      font-family: "Overpass", Arial, sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1;
+      text-decoration: none;
+      text-rendering: geometricPrecision;
+    }
+
+    .phone-icon {
+      display: inline-flex;
+      width: 15px;
+      height: 15px;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+    }
+
+    .estimate-button,
+    .hero-button {
+      position: absolute;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 45px;
+      background: #0088ce;
+      color: #fff;
+      font-family: "Overpass", Arial, sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1.2;
+      text-align: center;
+      text-decoration: none;
+      text-transform: uppercase;
+      text-rendering: geometricPrecision;
+    }
+
+    .estimate-button {
+      top: 62px;
+      left: 1594px;
+      width: 175px;
+      font-size: 16px;
+    }
+
+    .hero-title {
+      position: absolute;
+      z-index: 1;
+      top: 286px;
+      left: 408px;
+      width: 1106px;
+      height: 128px;
+      margin: 0;
+      color: #fff;
+      font-family: "Myriad Pro", Arial, sans-serif;
+      font-size: 60px;
+      font-weight: 400;
+      line-height: 72px;
+      text-align: center;
+      text-rendering: geometricPrecision;
+    }
+
+    .hero-description {
+      position: absolute;
+      z-index: 1;
+      top: 445px;
+      left: 509px;
+      width: 904px;
+      height: 57px;
+      margin: 0;
+      color: #fff;
+      font-family: "Overpass", Arial, sans-serif;
+      font-size: 22px;
+      font-weight: 400;
+      line-height: 36px;
+      text-align: center;
+      text-rendering: geometricPrecision;
+    }
+
+    .hero-button { top: 571px; width: 200px; }
+    .hero-button.services { left: 740px; }
+    .hero-button.projects { left: 981px; }
+
+    .hero-dots {
+      position: absolute;
+      z-index: 1;
+      top: 736px;
+      left: 918px;
+      display: flex;
+      gap: 6px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .hero-dots li {
+      width: 12px;
+      height: 12px;
+      border: 1px solid #0088ce;
+      border-radius: 50%;
+      background: #fff;
+    }
+
+    .hero-dots li[aria-current="true"] { background: #0088ce; }
+
+    @media (max-width: 1200px) {
+      .hero { margin-left: 0; margin-right: 0; }
+    }
+  </style>
+</head>
+<body>
+  <section class="hero" id="home" aria-label="Marine Construction homepage">
+    <a class="brand" href="#home" aria-label="Marine Construction home">
+      <img src="images/mc-logo-color.png" alt="Marine Construction">
+    </a>
+
+    <a class="header-phone" href="tel:8284953040">
+      <span class="phone-icon" aria-hidden="true">☎</span>
+      <span>828-495-3040</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#about">About v</a>
+      <a href="#services">Services v</a>
+      <a href="#projects">Projects v</a>
+      <a href="#service-areas">Service Areas v</a>
+      <a href="#resources">Resources v</a>
+      <a href="#referrals">Referrals</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="estimate-button" href="#contact">Get an Estimate</a>
+
+    <h1 class="hero-title">Custom Dock &amp; Shoreline Construction<br>in Lake Hickory, Lake James, &amp; Lake Rhodhiss</h1>
+    <p class="hero-description">Custom docks, seawalls, boat lifts, and shoreline solutions built by experienced professionals<br>for life on Lake Hickory, Lake Rhodhiss, and Lake James.</p>
+
+    <a class="hero-button services" href="#services">Explore Our Services</a>
+    <a class="hero-button projects" href="#projects">View Our Projects</a>
+
+    <ul class="hero-dots" aria-label="Hero slides">
+      <li aria-current="true" aria-label="Slide 1"></li>
+      <li aria-label="Slide 2"></li>
+      <li aria-label="Slide 3"></li>
+      <li aria-label="Slide 4"></li>
+      <li aria-label="Slide 5"></li>
+    </ul>
+  </section>
+</body>
+</html>
